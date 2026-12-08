@@ -1,0 +1,125 @@
+# ==========================================
+# SECURITY & CREDENTIALS (NEVER COMMIT)
+# ==========================================
+.env
+.env.*
+!.env.example
+secrets.h
+config_local.h
+*secret*
+*credential*
+*.pem
+*.key
+
+# ==========================================
+# C / C++ / ASSEMBLY / LINUX
+# ==========================================
+# Compiled object files, libraries, and executables
+*.o
+*.obj
+*.ko
+*.elf
+*.bin
+*.hex
+*.eep
+*.lss
+*.sym
+*.map
+*.out
+*.exe
+*.so
+*.dylib
+*.a
+*.lib
+*.dll
+*.d
+*.gch
+*.pch
+a.out
+bin/
+
+# Debug files and core dumps
+*.dSYM/
+*.su
+*.idb
+*.pdb
+core
+core.*
+vgcore.*
+
+# Build systems (CMake / Ninja / Make)
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.bak
+compile_commands.json
+
+# ==========================================
+# EMBEDDED (ARDUINO / AVR / ESP32 / PLATFORMIO)
+# ==========================================
+.pio/
+.pioenvs/
+.piolibdeps/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# ==========================================
+# JAVA / MAVEN / GRADLE
+# ==========================================
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+target/
+.gradle/
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+
+# ==========================================
+# JAVASCRIPT / TYPESCRIPT / NODE
+# ==========================================
+node_modules/
+dist/
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# IDEs, EDITORS & OS
+# ==========================================
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# JetBrains (CLion, IntelliJ, PyCharm)
+.idea/
+*.iml
+
+# Vim / Neovim / Emacs
+*.swp
+*.swo
+*~
+.#*
+
+# Linux & macOS
+.DS_Store
+Thumbs.db
+
