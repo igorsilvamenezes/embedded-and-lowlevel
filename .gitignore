@@ -57,8 +57,15 @@ Makefile.bak
 compile_commands.json
 
 # ==========================================
-# EMBEDDED (ARDUINO / AVR / ESP32 / PLATFORMIO)
+# EMBEDDED (PICO / RPI / AVR / ESP32 / ARDUINO)
 # ==========================================
+# Raspberry Pi Pico (RP2040 / RP2350)
+*.uf2
+*.pio.h
+generated/
+pico_sdk_import.cmake
+
+# PlatformIO & ESP-IDF
 .pio/
 .pioenvs/
 .piolibdeps/
@@ -66,6 +73,23 @@ sdkconfig
 sdkconfig.old
 managed_components/
 dependencies.lock
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # ==========================================
 # JAVA / MAVEN / GRADLE
@@ -77,19 +101,6 @@ dependencies.lock
 hs_err_pid*
 target/
 .gradle/
-
-# ==========================================
-# PYTHON
-# ==========================================
-__pycache__/
-*.py[cod]
-*$py.class
-.Python
-venv/
-.venv/
-env/
-ENV/
-.pytest_cache/
 
 # ==========================================
 # JAVASCRIPT / TYPESCRIPT / NODE
